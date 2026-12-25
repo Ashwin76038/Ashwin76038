@@ -1,16 +1,13 @@
-## Hi there 👋
+# Aswin S
 
-<!--
-**Ashwin76038/Ashwin76038** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science graduate focused on data analysis, dashboards and KPI reporting. I use SQL, Power BI, Python and Excel.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[OLT Analytics](https://github.com/Ashwin76038/OLT-Analytics-Dashboard) — Analysis of 1,280 sanitized service records, with reconciled KPIs and documented data limits.
+
+[Network congestion and churn analysis](https://github.com/Ashwin76038/network-congestion-churn-analysis) — Five days of simulated usage; full risk scores remain unavailable because 14-day windows are incomplete.
+
+[Civic Issue Reporting Analysis](https://github.com/Ashwin76038/Civic-Dashboard-PowerBI) — Sanitized analysis of 919 records, a Python validator and data-quality findings; no current Power BI report is included.
+
+[LinkedIn](https://www.linkedin.com/in/aswin760/)
